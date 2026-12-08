@@ -1,0 +1,74 @@
+{
+  "projectType": "webapp",
+  "assertions": [
+    {
+      "name": "frontend-typescript-check",
+      "kind": "process",
+      "command": "npm",
+      "args": ["run", "lint"],
+      "verificationMethod": "exit-code",
+      "expected": "0",
+      "timeoutSeconds": 180
+    },
+    {
+      "name": "tests-pass",
+      "kind": "process",
+      "command": "npm",
+      "args": ["test"],
+      "verificationMethod": "test-results",
+      "expected": "0",
+      "timeoutSeconds": 180
+    },
+    {
+      "name": "production-build",
+      "kind": "process",
+      "command": "npm",
+      "args": ["run", "build"],
+      "verificationMethod": "exit-code",
+      "expected": "0",
+      "timeoutSeconds": 300
+    },
+    {
+      "name": "home-page-server-rendered",
+      "kind": "http-probe",
+      "startCommand": "node",
+      "startArgs": ["..\\dev.js"],
+      "url": "http://localhost:3100/",
+      "verificationMethod": "output-contains",
+      "expected": "AutomotiveBusiness",
+      "env": {
+        "FRONTEND_PORT": "3100",
+        "SITE_URL": "https://example.test"
+      },
+      "timeoutSeconds": 120
+    },
+    {
+      "name": "robots-publishes-sitemap",
+      "kind": "http-probe",
+      "startCommand": "node",
+      "startArgs": ["..\\dev.js"],
+      "url": "http://localhost:3100/robots.txt",
+      "verificationMethod": "output-contains",
+      "expected": "https://example.test/sitemap.xml",
+      "env": {
+        "FRONTEND_PORT": "3100",
+        "SITE_URL": "https://example.test"
+      },
+      "timeoutSeconds": 120
+    },
+    {
+      "name": "sitemap-publishes-site-origin",
+      "kind": "http-probe",
+      "startCommand": "node",
+      "startArgs": ["..\\dev.js"],
+      "url": "http://localhost:3100/sitemap.xml",
+      "verificationMethod": "output-contains",
+      "expected": "https://example.test/",
+      "env": {
+        "FRONTEND_PORT": "3100",
+        "SITE_URL": "https://example.test"
+      },
+      "timeoutSeconds": 120
+    }
+  ]
+}

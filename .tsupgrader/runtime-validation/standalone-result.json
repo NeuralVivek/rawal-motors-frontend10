@@ -1,0 +1,175 @@
+{
+  "planHash": "d4e1874a926af3e66e95b379895b5d4a90bf30ddbebcdf402ed290d44c42c903",
+  "phase": "standalone",
+  "recordedAtUtc": "2026-12-04T18:38:19.4571672Z",
+  "retryCount": 3,
+  "resetBaseline": false,
+  "complete": true,
+  "result": {
+    "setupSucceeded": true,
+    "setupDurationMs": 0,
+    "setupFailureOutput": null,
+    "assertions": [
+      {
+        "name": "frontend-typescript-check",
+        "kind": "process",
+        "verificationMethod": "exit-code",
+        "passed": true,
+        "timedOut": false,
+        "skipped": false,
+        "skippedReason": null,
+        "exitCode": 0,
+        "outputSample": "\r\n\u003E rawal-motor-frontend@1.0.0 lint\r\n\u003E tsc --noEmit\r\n\r\n",
+        "durationMs": 2112
+      },
+      {
+        "name": "tests-pass",
+        "kind": "process",
+        "verificationMethod": "test-results",
+        "passed": true,
+        "timedOut": false,
+        "skipped": false,
+        "skippedReason": null,
+        "exitCode": 0,
+        "outputSample": "\r\n\u003E rawal-motor-frontend@1.0.0 test\r\n\u003E vitest run\r\n\r\n\r\n RUN  v5.1.2 C:/Users/KULDEEP/Downloads/rawal-motor-\u2014-luxury-car-spare-parts (3)/frontend\r\n\r\n\r\n Test Files  1 passed (1)\r\n      Tests  3 passed (3)\r\n   Start at  00:07:47\r\n   Duration  188ms (import 41%, transform 35%, worker 11%, tests 11%)\r\n\r\n",
+        "durationMs": 1236,
+        "testResults": {
+          "testFramework": "vitest",
+          "runnerDetectedFrom": "package_json",
+          "testsTotal": 3,
+          "testsPassed": 3,
+          "testsFailed": 0,
+          "testsSkipped": 0,
+          "parseFailed": false
+        }
+      },
+      {
+        "name": "production-build",
+        "kind": "process",
+        "verificationMethod": "exit-code",
+        "passed": true,
+        "timedOut": false,
+        "skipped": false,
+        "skippedReason": null,
+        "exitCode": 0,
+        "outputSample": "\r\n\u003E rawal-motor-frontend@1.0.0 build\r\n\u003E next build\r\n\r\n   \u25B2 Next.js 15.5.29\r\n\r\n   Creating an optimized production build ...\r\n \u2713 Compiled successfully in 1891ms\r\n   Linting and checking validity of types ...\r\n   Collecting page data ...\r\n   Generating static pages (0/2) ...\r\n \u2713 Generating static pages (2/2)\r\n   Finalizing page optimization ...\r\n   Collecting build traces ...\r\n\r\nRoute (app)                                 Size  First Load JS\r\n\u250C \u0192 /_not-found                            995 B         104 kB\r\n\u251C \u0192 /[[...slug]]                         91.2 kB         194 kB\r\n\u251C \u0192 /robots.txt                            127 B         103 kB\r\n\u2514 \u0192 /sitemap.xml                           127 B         103 kB\r\n\u002B First Load JS shared by all             103 kB\r\n  \u251C chunks/255-73938ce8a8eac1ad.js       46.6 kB\r\n  \u251C chunks/4bd1b696-c023c6e3521b1417.js  54.2 kB\r\n  \u2514 other shared chunks (total)          1.97 kB\r\n\r\n\r\n\u0192  (Dynamic)  server-rendered on demand\r\n\r\n",
+        "durationMs": 14969
+      },
+      {
+        "name": "home-page-server-rendered",
+        "kind": "http-probe",
+        "verificationMethod": "output-contains",
+        "passed": false,
+        "timedOut": false,
+        "skipped": false,
+        "skippedReason": null,
+        "exitCode": null,
+        "outputSample": "HTTP 500\n\u003C!DOCTYPE html\u003E\u003Chtml id=\u0022__next_error__\u0022\u003E\u003Chead\u003E\u003Cmeta charSet=\u0022utf-8\u0022/\u003E\u003Cmeta name=\u0022viewport\u0022 content=\u0022width=device-width, initial-scale=1\u0022/\u003E\u003Clink rel=\u0022preload\u0022 as=\u0022script\u0022 fetchPriority=\u0022low\u0022 href=\u0022/_next/static/chunks/webpack.js\u0022/\u003E\u003Cscript src=\u0022/_next/static/chunks/main-app.js\u0022 async=\u0022\u0022\u003E\u003C/script\u003E\u003Cscript src=\u0022/_next/static/chunks/app-pages-internals.js\u0022 async=\u0022\u0022\u003E\u003C/script\u003E\u003Cmeta name=\u0022robots\u0022 content=\u0022noindex\u0022/\u003E\u003Cmeta name=\u0022next-error\u0022 content=\u0022not-found\u0022/\u003E\u003Cscript src=\u0022/_next/static/chunks/polyfills.js\u0022 noModule=\u0022\u0022\u003E\u003C/script\u003E\u003C/head\u003E\u003Cbody\u003E\u003Cdiv hidden=\u0022\u0022\u003E\u003C!--$?--\u003E\u003Ctemplate id=\u0022B:0\u0022\u003E\u003C/template\u003E\u003C!--/$--\u003E\u003C/div\u003E\u003Cscript\u003ErequestAnimationFrame(function(){$RT=performance.now()});\u003C/script\u003E\u003Cscript src=\u0022/_next/static/chunks/webpack.js\u0022 id=\u0022_R_\u0022 async=\u0022\u0022\u003E\u003C/script\u003E\u003Cscript\u003E(self.__next_f=self.__next_f||[]).push([0])\u003C/script\u003E\u003Cscript\u003Eself.__next_f.push([1,\u00225:I[\\\u0022(app-pages-browser)/./node_modules/next/dist/next-devtools/userspace/app/segment-explorer-node.js\\\u0022,[\\\u0022app-pages-internals\\\u0022,\\\u0022static/chunks/app-pages-internals.js\\\u0022],\\\u0022SegmentViewNode\\\u0022]\\n7:\\\u0022$Sreact.fragment\\\u0022\\n1b:I[\\\u0022(app-pages-browser)/./node_modules/next/dist/client/components/layout-router.js\\\u0022,[\\\u0022app-pages-internals\\\u0022,\\\u0022static/chunks/app-pages-internals.js\\\u0022],\\\u0022\\\u0022]\\n1d:I[\\\u0022(app-pages-browser)/./node_modules/next/dist/client/components/render-from-template-context.js\\\u0022,[\\\u0022app-pages-internals\\\u0022,\\\u0022static/chunks/app-pages-internals.js\\\u0022],\\\u0022\\\u0022]\\n35:I[\\\u0022(app-pages-browser)/./node_modules/next/dist/lib/framework/boundary-components.js\\\u0022,[\\\u0022app-pages-internals\\\u0022,\\\u0022static/chunks/app-pages-internals.js\\\u0022],\\\u0022OutletBoundary\\\u0022]\\n3c:I[\\\u0022(app-pages-browser)/./node_modules/next/dist/client/components/metadata/async-metadata.js\\\u0022,[\\\u0022app-pages-internals\\\u0022,\\\u0022static/chunks/app-pages-internals.js\\\u0022],\\\u0022AsyncMetadataOutlet\\\u0022]\\n44:I[\\\u0022(app-pages-browser)/./node_modules/next/dist/lib/framework/boundary-components.js\\\u0022,[\\\u0022app-pages-internals\\\u0022,\\\u0022static/chunks/app-pages-internals.js\\\u0022],\\\u0022ViewportBoundary\\\u0022]\\n4a:I[\\\u0022(app-pages-browser)/./node_modules/next/dist/lib/framework/boundary-components.js\\\u0022,[\\\u0022app-pages-internals\\\u0022,\\\u0022static/chunks/app-pages-internals.js\\\u0022],\\\u0022MetadataBoundary\\\u0022]\\n4f:\\\u0022$Sreact.suspense\\\u0022\\n53:I[\\\u0022(app-pages-browser)/./node_modules/next/dist/client/components/builtin/global-error.js\\\u0022,[\\\u0022app-pages-internals\\\u0022,\\\u0022static/chunks/app-pages-internals.js\\\u0022],\\\u0022\\\u0022]\\n:HL[\\\u0022/_next/static/css/app/layout.css?v=1796409489687\\\u0022,\\\u0022style\\\u0022]\\n:N1796409489704.553\\n3:\\\u0022$EObject.defineProperty(()=\\u003e{ctx.componentMod.preloadStyle(fullHref,ctx.renderOpts.crossOrigin,ctx.nonce)},\\\\\\\u0022name\\\\\\\u0022,{value:\\\\\\\u0022\\\\\\\u0022})\\\u0022\\n2:{\\\u0022name\\\u0022:\\\u0022Preloads\\\u0022,\\\u0022key\\\u0022:null,\\\u0022env\\\u0022:\\\u0022Server\\\u0022,\\\u0022stack\\\u0022:[],\\\u0022props\\\u0022:{\\\u0022preloadCallbacks\\\u0022:[\\\u0022$3\\\u0022]}}\\n4:[]\\n6:[]\\n8:[[\\\u0022Array.map\\\u0022,\\\u0022\\\u0022,0,0,0,0,false]]\\nb:I[\\\u0022(app-pages-browser)/./node_modules/next/dist/client/components/layout-router.js\\\u0022,[\\\u0022app-pages-internals\\\u0022,\\\u0022static/chunks/app-pages-internals.js\\\u0022],\\\u0022\\\u0022]\\ne:I[\\\u0022(app-pages-browser)/./node_modules/next/dist/client/components/render-from-template-context.js\\\u0022,[\\\u0022app-pages-internals\\\u0022,\\\u0022st\u0022])\u003C/script\u003E\u003Cscript\u003Eself.__next_f.push([1,\u0022atic/chunks/app-pages-internals.js\\\u0022],\\\u0022\\\u0022]\\nf:{}\\n10:[[\\\u0022Promise.all\\\u0022,\\\u0022\\\u0022,0,0,0,0,true]]\\nd:{\\\u0022children\\\u0022:[\\\u0022$\\\u0022,\\\u0022$Le\\\u0022,null,\\\u0022$f\\\u0022,null,\\\u0022$10\\\u0022,1]}\\n11:[[\\\u0022Promise.all\\\u0022,\\\u0022\\\u0022,0,0,0,0,true]]\\nc:{\\\u0022parallelRouterKey\\\u0022:\\\u0022children\\\u0022,\\\u0022error\\\u0022:\\\u0022$undefined\\\u0022,\\\u0022errorStyles\\\u0022:\\\u0022$undefined\\\u0022,\\\u0022errorScripts\\\u0022:\\\u0022$undefined\\\u0022,\\\u0022template\\\u0022:[\\\u0022$\\\u0022,\\\u0022$7\\\u0022,null,\\\u0022$d\\\u0022,null,\\\u0022$11\\\u0022,0],\\\u0022templateStyles\\\u0022:\\\u0022$undefined\\\u0022,\\\u0022templateScripts\\\u0022:\\\u0022$undefined\\\u0022,\\\u0022notFound\\\u0022:\\\u0022$Y\\\u0022,\\\u0022forbidden\\\u0022:\\\u0022$undefined\\\u0022,\\\u0022unauthorized\\\u0022:\\\u0022$undefined\\\u0022,\\\u0022segmentViewBoundaries\\\u0022:\\\u0022$Y\\\u0022}\\n12:[[\\\u0022Promise.all\\\u0022,\\\u0022\\\u0022,0,0,0,0,true]]\\na:{\\\u0022name\\\u0022:\\\u0022RootLayout\\\u0022,\\\u0022key\\\u0022:null,\\\u0022env\\\u0022:\\\u0022Server\\\u0022,\\\u0022stack\\\u0022:[],\\\u0022props\\\u0022:{\\\u0022children\\\u0022:[\\\u0022$\\\u0022,\\\u0022$Lb\\\u0022,null,\\\u0022$c\\\u0022,null,\\\u0022$12\\\u0022,1],\\\u0022params\\\u0022:\\\u0022$Y\\\u0022}}\\n13:[[\\\u0022RootLayout\\\u0022,\\\u0022webpack-internal:///(rsc)/./app/layout.tsx\\\u0022,38,87,37,1,false]]\\n14:[[\\\u0022RootLayout\\\u0022,\\\u0022webpack-internal:///(rsc)/./app/layout.tsx\\\u0022,41,88,37,1,false]]\\n15:[[\\\u0022RootLayout\\\u0022,\\\u0022webpack-internal:///(rsc)/./app/layout.tsx\\\u0022,43,96,\n\u2026[truncated]",
+        "durationMs": 7120
+      },
+      {
+        "name": "robots-publishes-sitemap",
+        "kind": "http-probe",
+        "verificationMethod": "output-contains",
+        "passed": true,
+        "timedOut": false,
+        "skipped": false,
+        "skippedReason": null,
+        "exitCode": null,
+        "outputSample": "HTTP 200\nUser-Agent: *\nAllow: /\n\nSitemap: https://example.test/sitemap.xml\n\n--- server output ---\n\u25C7 injected env (7) from .env // tip: \u2318 suppress logs { quiet: true }\r\nCloudinary Environment Check: { cloudName: true, apiKey: true, apiSecret: true }\r\n   \u25B2 Next.js 15.5.29\r\n   - Local:        http://localhost:3100\r\n   - Network:      http://10.228.158.187:3100\r\n\r\n \u2713 Starting...\r\n \u2713 Ready in 2.1s\r\n \u25CB Compiling /robots.txt ...\r\n \u2713 Compiled /robots.txt in 866ms (319 modules)\r\n",
+        "durationMs": 4334
+      },
+      {
+        "name": "sitemap-publishes-site-origin",
+        "kind": "http-probe",
+        "verificationMethod": "output-contains",
+        "passed": false,
+        "timedOut": false,
+        "skipped": false,
+        "skippedReason": null,
+        "exitCode": null,
+        "outputSample": "HTTP 500\n\n--- server output ---\n\u25C7 injected env (7) from .env // tip: \u2318 custom filepath { path: \u0027/custom/path/.env\u0027 }\r\nCloudinary Environment Check: { cloudName: true, apiKey: true, apiSecret: true }\r\n   \u25B2 Next.js 15.5.29\r\n   - Local:        http://localhost:3100\r\n   - Network:      http://10.228.158.187:3100\r\n\r\n \u2713 Starting...\r\n \u2713 Ready in 2.5s\r\n \u25CB Compiling /sitemap.xml ...\r\n \u2713 Compiled /sitemap.xml in 769ms (321 modules)\r\n[TypeError: fetch failed] {\r\n  [cause]: [AggregateError: ] { code: \u0027ECONNREFUSED\u0027 }\r\n}\r\n",
+        "durationMs": 4729
+      }
+    ],
+    "executions": [
+      {
+        "source": "frontend-typescript-check",
+        "resolvedExecutable": "C:\\Program Files\\nodejs\\npm.CMD",
+        "args": [
+          "run",
+          "lint"
+        ],
+        "cwd": "C:\\Users\\KULDEEP\\Downloads\\rawal-motor-\u2014-luxury-car-spare-parts (3)\\frontend",
+        "env": {},
+        "prependPath": [],
+        "platform": "win32"
+      },
+      {
+        "source": "tests-pass",
+        "resolvedExecutable": "C:\\Program Files\\nodejs\\npm.CMD",
+        "args": [
+          "test"
+        ],
+        "cwd": "C:\\Users\\KULDEEP\\Downloads\\rawal-motor-\u2014-luxury-car-spare-parts (3)\\frontend",
+        "env": {},
+        "prependPath": [],
+        "platform": "win32"
+      },
+      {
+        "source": "production-build",
+        "resolvedExecutable": "C:\\Program Files\\nodejs\\npm.CMD",
+        "args": [
+          "run",
+          "build"
+        ],
+        "cwd": "C:\\Users\\KULDEEP\\Downloads\\rawal-motor-\u2014-luxury-car-spare-parts (3)\\frontend",
+        "env": {},
+        "prependPath": [],
+        "platform": "win32"
+      },
+      {
+        "source": "home-page-server-rendered",
+        "resolvedExecutable": "C:\\Program Files\\nodejs\\node.EXE",
+        "args": [
+          "..\\dev.js"
+        ],
+        "cwd": "C:\\Users\\KULDEEP\\Downloads\\rawal-motor-\u2014-luxury-car-spare-parts (3)\\frontend",
+        "env": {
+          "FRONTEND_PORT": "3100",
+          "SITE_URL": "https://example.test"
+        },
+        "prependPath": [],
+        "platform": "win32"
+      },
+      {
+        "source": "robots-publishes-sitemap",
+        "resolvedExecutable": "C:\\Program Files\\nodejs\\node.EXE",
+        "args": [
+          "..\\dev.js"
+        ],
+        "cwd": "C:\\Users\\KULDEEP\\Downloads\\rawal-motor-\u2014-luxury-car-spare-parts (3)\\frontend",
+        "env": {
+          "FRONTEND_PORT": "3100",
+          "SITE_URL": "https://example.test"
+        },
+        "prependPath": [],
+        "platform": "win32"
+      },
+      {
+        "source": "sitemap-publishes-site-origin",
+        "resolvedExecutable": "C:\\Program Files\\nodejs\\node.EXE",
+        "args": [
+          "..\\dev.js"
+        ],
+        "cwd": "C:\\Users\\KULDEEP\\Downloads\\rawal-motor-\u2014-luxury-car-spare-parts (3)\\frontend",
+        "env": {
+          "FRONTEND_PORT": "3100",
+          "SITE_URL": "https://example.test"
+        },
+        "prependPath": [],
+        "platform": "win32"
+      }
+    ]
+  }
+}
